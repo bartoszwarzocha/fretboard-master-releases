@@ -16,7 +16,7 @@ The first release of the all-new Fretboard Master™, rebuilt from the ground up
 - Theory with the circle of fifths and chord progressions.
 - Practice plan, progress tracking and achievements.
 - Five languages: English, Polish, German, Spanish and Russian.
-- Windows and Linux (.deb package) versions.
+- Windows version from the Microsoft Store, Linux version as a .deb package.
 
 ## Version 1.1.0 BETA – December 2009
 
