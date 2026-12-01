@@ -12,11 +12,10 @@ Fretboard Master™ has two modes in one program. **STANDARD** covers classical,
 |---|---|
 | Windows | Microsoft Store (link coming soon) |
 | Linux | `fretboard-master_<version>_amd64.deb` (Debian/Ubuntu package) on the [Releases](https://github.com/bartoszwarzocha/fretboard-master-releases/releases/latest) page |
-| Linux | Flathub, app ID `pl.com.bwdsp.FretboardMaster` (coming soon) |
 
-The newest version is always under [Latest release](https://github.com/bartoszwarzocha/fretboard-master-releases/releases/latest). This repository keeps only the latest release and the one before it. Each release also contains `fretboard-master-<version>-linux-flatpak.tar.gz`, the program files from which the Flathub package is built.
+The newest version is always under [Latest release](https://github.com/bartoszwarzocha/fretboard-master-releases/releases/latest). This repository keeps only the latest release and the one before it.
 
-The Microsoft Store and Flathub update the program themselves. The .deb version checks this repository for new versions and lets you know when an update is available.
+The Microsoft Store updates the program itself. The .deb version checks this repository for new versions and lets you know when an update is available.
 
 ## What it does
 
