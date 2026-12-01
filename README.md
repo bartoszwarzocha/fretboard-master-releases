@@ -34,6 +34,8 @@ The program checks this repository for new versions and lets you know when an up
 | | Windows | Linux |
 |---|---|---|
 | System | Windows 10 or 11, 64-bit | Ubuntu 24.04 or later, Debian 13 or later (x86-64) |
+| Memory | 2 GB RAM | 2 GB RAM |
+| Disk space | 400 MB | 400 MB |
 | Graphics | OpenGL 3.3 | OpenGL 3.3 |
 | Audio input | A microphone or an audio interface for live scoring | A microphone or an audio interface for live scoring |
 
