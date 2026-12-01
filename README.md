@@ -1,0 +1,62 @@
+# Fretboard Master™
+
+Official releases of **Fretboard Master™**, a free program for learning the fretboard and the fingerboard.
+
+Fretboard Master™ has two modes in one program. **STANDARD** covers classical, acoustic and electric guitar as well as bass guitar (4, 5 and 6 strings). **Symphony** covers violin, viola and cello. You pick the mode at start-up and can switch at any time.
+
+**Program website:** https://bwdsp.com.pl/fretboardmaster/
+
+## Download
+
+Every version is published on the [Releases](https://github.com/bartoszwarzocha/fretboard-master-releases/releases) page. The newest one is always under [Latest release](https://github.com/bartoszwarzocha/fretboard-master-releases/releases/latest).
+
+| System | File |
+|---|---|
+| Windows | `FretboardMaster-<version>-setup.exe` (installer) |
+| Linux | `fretboard-master_<version>_amd64.deb` (Debian/Ubuntu package) |
+
+The program checks this repository for new versions and lets you know when an update is available.
+
+## What it does
+
+- A realistic 3D fretboard and three clear diagrams, with capo, alternate tunings and a left-handed layout.
+- A fretless fingerboard for bowed strings, with finger-position guides you can gradually turn off.
+- Live scoring: the program recognises the notes and chords you play, and on bowed strings it measures intonation to the cent.
+- Scales, chords, arpeggios, intervals, positions and double stops, with explanations written for beginners, plus improvisation over a backing track.
+- Sight-reading in treble, alto, tenor and bass clef, with optional tablature.
+- Metronome, drum machine, looper, chord backing and tuner.
+- Theory with the circle of fifths and chord progressions.
+- Practice plan, progress tracking and achievements.
+- Five languages: English, Polish, German, Spanish and Russian.
+
+## System requirements
+
+| | Windows | Linux |
+|---|---|---|
+| System | Windows 10 or 11, 64-bit | Ubuntu 24.04 or later, Debian 13 or later (x86-64) |
+| Graphics | OpenGL 3.3 | OpenGL 3.3 |
+| Audio input | A microphone or an audio interface for live scoring (ASIO® supported) | A microphone or an audio interface for live scoring |
+
+## Version history
+
+See [CHANGELOG.md](CHANGELOG.md).
+
+## Licence
+
+Fretboard Master™ is closed-source freeware. You may use it free of charge under the terms of its licence, which is shown during installation and available at https://bwdsp.com.pl/fretboardmaster/licencja.html. The program is not open source and this repository contains only release files and documentation.
+
+The program includes components by other authors, each under its own licence. Their list and full licence texts are in the program, under About → Show licence.
+
+## Reporting a bug
+
+Please send bug reports by e-mail to **it@bwdsp.com.pl**. Describe what you did, what you expected and what happened, and include the program version and your operating system.
+
+## Trademarks
+
+Fretboard Master™ is a trademark of BW Digital Systems & Publishing – Bartosz Warzocha.
+
+ASIO is a trademark of Steinberg Media Technologies GmbH, registered in Europe and other countries.
+
+---
+
+© 2026 BW Digital Systems & Publishing – Bartosz Warzocha. All rights reserved.
