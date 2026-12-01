@@ -35,7 +35,7 @@ The program checks this repository for new versions and lets you know when an up
 |---|---|---|
 | System | Windows 10 or 11, 64-bit | Ubuntu 24.04 or later, Debian 13 or later (x86-64) |
 | Graphics | OpenGL 3.3 | OpenGL 3.3 |
-| Audio input | A microphone or an audio interface for live scoring (ASIO® supported) | A microphone or an audio interface for live scoring |
+| Audio input | A microphone or an audio interface for live scoring | A microphone or an audio interface for live scoring |
 
 ## Version history
 
@@ -54,8 +54,6 @@ Please send bug reports by e-mail to **it@bwdsp.com.pl**. Describe what you did,
 ## Trademarks
 
 Fretboard Master™ is a trademark of BW Digital Systems & Publishing – Bartosz Warzocha.
-
-ASIO is a trademark of Steinberg Media Technologies GmbH, registered in Europe and other countries.
 
 ---
 

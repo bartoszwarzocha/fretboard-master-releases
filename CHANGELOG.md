@@ -2,7 +2,7 @@
 
 Every release of Fretboard Master™ and what each one brought, newest first.
 
-## Version 2.0.0 – release date to be announced
+## Version 2.0.0 – 1 December 2026
 
 The first release of the all-new Fretboard Master™, rebuilt from the ground up.
 
@@ -15,7 +15,6 @@ The first release of the all-new Fretboard Master™, rebuilt from the ground up
 - Metronome, drum machine, looper, chord backing and tuner.
 - Theory with the circle of fifths and chord progressions.
 - Practice plan, progress tracking and achievements.
-- ASIO® driver support on Windows.
 - Five languages: English, Polish, German, Spanish and Russian.
 - Windows and Linux (.deb package) versions.
 
@@ -65,7 +64,5 @@ A fix for version 1.0.3. A full installer with these fixes followed in December 
 The first version with the program's core features.
 
 ---
-
-ASIO is a trademark of Steinberg Media Technologies GmbH, registered in Europe and other countries.
 
 © 2026 BW Digital Systems & Publishing – Bartosz Warzocha. All rights reserved.
